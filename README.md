@@ -2,7 +2,7 @@
 
 Six-degree-of-freedom robotic arm, designed as the manipulator of the [Nomad Mars rover](https://github.com/Radek-Wojcik/nomad-rover), built around custom 100:1 dual cycloidal gearboxes, BLDC motors with absolute encoders and a quick-change tool changer. Work in progress.
 
-![License](https://img.shields.io/badge/license-MIT-blue) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-informational) ![Python](https://img.shields.io/badge/Python-3-informational)
+![License](https://img.shields.io/badge/license-All%20rights%20reserved-red) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-informational) ![Python](https://img.shields.io/badge/Python-3-informational)
 
 <img src="docs/assets/arm-overview.jpg" alt="Render of the six-axis CHWYTATRON arm with a lattice forearm and a red gripper" width="800">
 
@@ -51,7 +51,7 @@ Designing and building the arm: kinematics, the cycloidal gearbox, the gripper a
 
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE).
+Copyright (c) 2026 Radosław Wójcik. All rights reserved. No use, copying, modification or distribution without the author's written permission. See [LICENSE](LICENSE).
 
 ## Author
 
