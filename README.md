@@ -38,11 +38,12 @@ The script prints the `X equation` and `Y equation` in Fusion 360 syntax. The re
 
 ```
 chwytatron/
+├── cad/          # STEP models: full arm (zipped), cycloidal drive (STEP and Fusion archive)
 ├── tools/        # cycloidal.py
 └── docs/assets/  # renders
 ```
 
-[DO POTWIERDZENIA: modele CAD ramienia, przekładni i tool changera (.f3z/STEP) — nie ma ich w „Projekty moje”; bez nich repo jest prawie puste.]
+The CAD models (Fusion 360) are in [`cad/`](cad/): the full arm assembly as a zipped STEP file (too large for GitHub unpacked) and the cycloidal drive assembly as STEP and Fusion archive (.f3z).
 
 ## My role
 
